@@ -1,0 +1,318 @@
+[
+  {
+    "id": "m-arith-001",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "What is 347 + 256?",
+    "type": "numeric",
+    "answer": 603,
+    "explanation": "Line up the columns: 7+6=13 (carry 1), 4+5+1=10 (carry 1), 3+2+1=6. Answer: 603."
+  },
+  {
+    "id": "m-arith-002",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "What is 500 − 183?",
+    "type": "numeric",
+    "answer": 317,
+    "explanation": "500 − 183: borrow from the hundreds. 500 − 183 = 317."
+  },
+  {
+    "id": "m-arith-003",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "What is 24 × 5?",
+    "type": "numeric",
+    "answer": 120,
+    "explanation": "24 × 5 = 20 × 5 + 4 × 5 = 100 + 20 = 120."
+  },
+  {
+    "id": "m-arith-004",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "What is 1,245 + 3,678?",
+    "type": "numeric",
+    "answer": 4923,
+    "explanation": "Add column by column: 5+8=13, 4+7+1=12, 2+6+1=9, 1+3=4. Answer: 4,923."
+  },
+  {
+    "id": "m-arith-005",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "What is 36 × 14?",
+    "type": "numeric",
+    "answer": 504,
+    "explanation": "36 × 14 = 36 × 10 + 36 × 4 = 360 + 144 = 504."
+  },
+  {
+    "id": "m-arith-006",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "What is 846 ÷ 2?",
+    "type": "numeric",
+    "answer": 423,
+    "explanation": "846 ÷ 2: 8÷2=4, 4÷2=2, 6÷2=3. Answer: 423."
+  },
+  {
+    "id": "m-arith-007",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "What is 4,562 × 7?",
+    "type": "numeric",
+    "answer": 31934,
+    "explanation": "4,562 × 7: 2×7=14, 6×7+1=43, 5×7+4=39, 4×7+3=31. Answer: 31,934."
+  },
+  {
+    "id": "m-arith-008",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "What is 8,000 − 2,347?",
+    "type": "numeric",
+    "answer": 5653,
+    "explanation": "8,000 − 2,347 = 5,653. Use counting on: 2,347 + 53 = 2,400, + 5,600 = 8,000. Total added: 5,653."
+  },
+  {
+    "id": "m-arith-009",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 4,
+    "prompt": "What is 2,456 × 23?",
+    "type": "numeric",
+    "answer": 56488,
+    "explanation": "2,456 × 23 = 2,456 × 20 + 2,456 × 3 = 49,120 + 7,368 = 56,488."
+  },
+  {
+    "id": "m-arith-010",
+    "subject": "maths",
+    "topic": "arithmetic",
+    "difficulty": 5,
+    "prompt": "What is 12,345 + 67,890 − 5,235?",
+    "type": "numeric",
+    "answer": 75000,
+    "explanation": "12,345 + 67,890 = 80,235. Then 80,235 − 5,235 = 75,000."
+  },
+  {
+    "id": "m-times-001",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 1,
+    "prompt": "What is 6 × 7?",
+    "type": "numeric",
+    "answer": 42,
+    "explanation": "6 × 7 = 42. A handy trick: 6 × 7 is 'six sevens are forty-two'."
+  },
+  {
+    "id": "m-times-002",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 1,
+    "prompt": "What is 8 × 9?",
+    "type": "numeric",
+    "answer": 72,
+    "explanation": "8 × 9 = 72. Remember: 7-2 and 7+2=9, 8 × 9 = 72."
+  },
+  {
+    "id": "m-times-003",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 1,
+    "prompt": "What is 7 × 8?",
+    "type": "numeric",
+    "answer": 56,
+    "explanation": "7 × 8 = 56. Think: 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+    "id": "m-times-004",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 2,
+    "prompt": "What is 12 × 11?",
+    "type": "numeric",
+    "answer": 132,
+    "explanation": "12 × 11 = 12 × 10 + 12 × 1 = 120 + 12 = 132."
+  },
+  {
+    "id": "m-times-005",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 2,
+    "prompt": "What is 9 × 12?",
+    "type": "numeric",
+    "answer": 108,
+    "explanation": "9 × 12 = 9 × 10 + 9 × 2 = 90 + 18 = 108."
+  },
+  {
+    "id": "m-times-006",
+    "subject": "maths",
+    "topic": "times-tables",
+    "difficulty": 3,
+    "prompt": "What is 63 ÷ 9?",
+    "type": "numeric",
+    "answer": 7,
+    "explanation": "63 ÷ 9 = 7 because 9 × 7 = 63."
+  },
+  {
+    "id": "m-frac-001",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 1,
+    "prompt": "What is ½ of 48?",
+    "type": "numeric",
+    "answer": 24,
+    "explanation": "½ of 48 = 48 ÷ 2 = 24."
+  },
+  {
+    "id": "m-frac-002",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 2,
+    "prompt": "What is ¾ of 120?",
+    "type": "numeric",
+    "answer": 90,
+    "explanation": "¼ of 120 = 30, so ¾ = 30 × 3 = 90."
+  },
+  {
+    "id": "m-frac-003",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 2,
+    "prompt": "What is ½ + ¼?",
+    "type": "mcq",
+    "choices": ["½", "¾", "¼", "1"],
+    "answer": "¾",
+    "explanation": "½ = 2/4, so 2/4 + 1/4 = 3/4 = ¾."
+  },
+  {
+    "id": "m-frac-004",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 3,
+    "prompt": "What is ⅓ of 270?",
+    "type": "numeric",
+    "answer": 90,
+    "explanation": "⅓ of 270 = 270 ÷ 3 = 90."
+  },
+  {
+    "id": "m-frac-005",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 3,
+    "prompt": "Which fraction is equivalent to 4/10?",
+    "type": "mcq",
+    "choices": ["½", "⅖", "¾", "⅗"],
+    "answer": "⅖",
+    "explanation": "4/10 simplified: divide top and bottom by 2 = 2/5 = ⅖."
+  },
+  {
+    "id": "m-frac-006",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 4,
+    "prompt": "What is 2/5 + 3/10?",
+    "type": "mcq",
+    "choices": ["7/10", "5/15", "½", "5/10"],
+    "answer": "7/10",
+    "explanation": "2/5 = 4/10, so 4/10 + 3/10 = 7/10."
+  },
+  {
+    "id": "m-frac-007",
+    "subject": "maths",
+    "topic": "fractions",
+    "difficulty": 5,
+    "prompt": "What is 3/4 − 2/6? Give your answer as a simplified fraction.",
+    "type": "mcq",
+    "choices": ["5/12", "1/2", "1/12", "7/12"],
+    "answer": "5/12",
+    "explanation": "3/4 = 9/12, 2/6 = 4/12. 9/12 − 4/12 = 5/12."
+  },
+  {
+    "id": "m-reason-001",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 1,
+    "prompt": "A book costs £3.50. How much change do you get from £5?",
+    "type": "mcq",
+    "choices": ["£1.50", "£2.50", "£1.00", "£2.00"],
+    "answer": "£1.50",
+    "explanation": "£5.00 − £3.50 = £1.50."
+  },
+  {
+    "id": "m-reason-002",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 2,
+    "prompt": "There are 24 children in a class. ¼ of them walk to school. How many walk?",
+    "type": "numeric",
+    "answer": 6,
+    "explanation": "¼ of 24 = 24 ÷ 4 = 6 children walk."
+  },
+  {
+    "id": "m-reason-003",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 2,
+    "prompt": "A rectangle is 8 cm long and 5 cm wide. What is its perimeter?",
+    "type": "numeric",
+    "answer": 26,
+    "explanation": "Perimeter = 2 × (8 + 5) = 2 × 13 = 26 cm."
+  },
+  {
+    "id": "m-reason-004",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 3,
+    "prompt": "A train leaves at 09:45 and arrives at 11:20. How many minutes is the journey?",
+    "type": "numeric",
+    "answer": 95,
+    "explanation": "09:45 to 10:00 = 15 min, 10:00 to 11:00 = 60 min, 11:00 to 11:20 = 20 min. Total = 95 minutes."
+  },
+  {
+    "id": "m-reason-005",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 3,
+    "prompt": "What is the area of a triangle with base 10 cm and height 6 cm?",
+    "type": "numeric",
+    "answer": 30,
+    "explanation": "Area of triangle = ½ × base × height = ½ × 10 × 6 = 30 cm²."
+  },
+  {
+    "id": "m-reason-006",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 4,
+    "prompt": "A bag has 3 red, 5 blue, and 2 green marbles. What is the probability of picking a blue marble?",
+    "type": "mcq",
+    "choices": ["1/2", "1/3", "5/10", "Both 1/2 and 5/10"],
+    "answer": "Both 1/2 and 5/10",
+    "explanation": "Total marbles = 10. Blue = 5. Probability = 5/10 = 1/2. Both answers are correct!"
+  },
+  {
+    "id": "m-reason-007",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 4,
+    "prompt": "Apples cost 35p each. How much do 15 apples cost? Give your answer in pounds.",
+    "type": "numeric",
+    "answer": 5.25,
+    "explanation": "15 × 35p = 525p = £5.25."
+  },
+  {
+    "id": "m-reason-008",
+    "subject": "maths",
+    "topic": "reasoning",
+    "difficulty": 5,
+    "prompt": "A cuboid is 4 cm × 3 cm × 5 cm. What is its volume in cm³?",
+    "type": "numeric",
+    "answer": 60,
+    "explanation": "Volume = length × width × height = 4 × 3 × 5 = 60 cm³."
+  }
+]

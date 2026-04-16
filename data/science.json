@@ -1,0 +1,200 @@
+[
+  {
+    "id": "s-bio-001",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 1,
+    "prompt": "Which part of a plant takes in water from the soil?",
+    "type": "mcq",
+    "choices": ["Leaves", "Stem", "Roots", "Flower"],
+    "answer": "Roots",
+    "explanation": "Roots grow underground and absorb water and nutrients from the soil."
+  },
+  {
+    "id": "s-bio-002",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 1,
+    "prompt": "What is the main function of the heart?",
+    "type": "mcq",
+    "choices": ["To breathe", "To pump blood", "To digest food", "To think"],
+    "answer": "To pump blood",
+    "explanation": "The heart is a muscle that pumps blood around the body through blood vessels."
+  },
+  {
+    "id": "s-bio-003",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 2,
+    "prompt": "Which type of animal is a frog?",
+    "type": "mcq",
+    "choices": ["Mammal", "Reptile", "Amphibian", "Fish"],
+    "answer": "Amphibian",
+    "explanation": "Frogs are amphibians — they can live both in water and on land, and they lay eggs in water."
+  },
+  {
+    "id": "s-bio-004",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 2,
+    "prompt": "What process do plants use to make their own food using sunlight?",
+    "type": "mcq",
+    "choices": ["Respiration", "Photosynthesis", "Digestion", "Germination"],
+    "answer": "Photosynthesis",
+    "explanation": "Photosynthesis is when plants use sunlight, water and carbon dioxide to make glucose (food) and oxygen."
+  },
+  {
+    "id": "s-bio-005",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 3,
+    "prompt": "In a food chain: grass → rabbit → fox, what is the rabbit called?",
+    "type": "mcq",
+    "choices": ["Producer", "Primary consumer", "Secondary consumer", "Decomposer"],
+    "answer": "Primary consumer",
+    "explanation": "The rabbit eats the grass (producer), making it a primary consumer. The fox eats the rabbit, making it a secondary consumer."
+  },
+  {
+    "id": "s-bio-006",
+    "subject": "science",
+    "topic": "biology",
+    "difficulty": 4,
+    "prompt": "Which organ system is responsible for breaking down food into nutrients?",
+    "type": "mcq",
+    "choices": ["Respiratory system", "Circulatory system", "Digestive system", "Nervous system"],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down into nutrients your body can use. It includes the mouth, stomach, and intestines."
+  },
+  {
+    "id": "s-chem-001",
+    "subject": "science",
+    "topic": "chemistry",
+    "difficulty": 1,
+    "prompt": "What are the three states of matter?",
+    "type": "mcq",
+    "choices": ["Hot, cold, warm", "Solid, liquid, gas", "Big, medium, small", "Hard, soft, smooth"],
+    "answer": "Solid, liquid, gas",
+    "explanation": "The three states of matter are solid (like ice), liquid (like water), and gas (like steam)."
+  },
+  {
+    "id": "s-chem-002",
+    "subject": "science",
+    "topic": "chemistry",
+    "difficulty": 2,
+    "prompt": "What happens to water when it is heated to 100°C?",
+    "type": "mcq",
+    "choices": ["It freezes", "It boils and turns to steam", "It stays the same", "It turns to ice"],
+    "answer": "It boils and turns to steam",
+    "explanation": "At 100°C, water reaches its boiling point and evaporates, turning from a liquid into a gas (steam)."
+  },
+  {
+    "id": "s-chem-003",
+    "subject": "science",
+    "topic": "chemistry",
+    "difficulty": 2,
+    "prompt": "Which of these is a reversible change?",
+    "type": "mcq",
+    "choices": ["Burning wood", "Melting chocolate", "Cooking an egg", "Rusting iron"],
+    "answer": "Melting chocolate",
+    "explanation": "Melting chocolate is reversible — you can cool it down and it goes solid again. Burning, cooking, and rusting are irreversible."
+  },
+  {
+    "id": "s-chem-004",
+    "subject": "science",
+    "topic": "chemistry",
+    "difficulty": 3,
+    "prompt": "How would you separate sand from water?",
+    "type": "mcq",
+    "choices": ["Evaporation", "Filtering", "Magnetism", "Sieving"],
+    "answer": "Filtering",
+    "explanation": "Sand doesn't dissolve in water, so you can pour the mixture through a filter — the sand gets trapped and the water passes through."
+  },
+  {
+    "id": "s-chem-005",
+    "subject": "science",
+    "topic": "chemistry",
+    "difficulty": 4,
+    "prompt": "How would you get salt back from salty water?",
+    "type": "mcq",
+    "choices": ["Filtering", "Magnetism", "Evaporation", "Sieving"],
+    "answer": "Evaporation",
+    "explanation": "Salt dissolves in water, so you cannot filter it. If you evaporate the water (heat it), the salt is left behind."
+  },
+  {
+    "id": "s-phys-001",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 1,
+    "prompt": "What force pulls things towards the ground?",
+    "type": "mcq",
+    "choices": ["Magnetism", "Friction", "Gravity", "Air resistance"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the force that pulls everything towards the centre of the Earth. It's why things fall down."
+  },
+  {
+    "id": "s-phys-002",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 2,
+    "prompt": "Which of these is a source of light?",
+    "type": "mcq",
+    "choices": ["The Moon", "A mirror", "The Sun", "A white wall"],
+    "answer": "The Sun",
+    "explanation": "The Sun produces its own light. The Moon only reflects light from the Sun — it is not a light source."
+  },
+  {
+    "id": "s-phys-003",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 2,
+    "prompt": "What type of circuit has only one path for electricity to flow?",
+    "type": "mcq",
+    "choices": ["Parallel circuit", "Series circuit", "Open circuit", "Short circuit"],
+    "answer": "Series circuit",
+    "explanation": "In a series circuit, electricity flows along one single path through all components, one after another."
+  },
+  {
+    "id": "s-phys-004",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 3,
+    "prompt": "Why does a ball eventually stop rolling on grass?",
+    "type": "mcq",
+    "choices": ["Gravity pulls it down", "Friction slows it down", "It runs out of energy", "The wind stops it"],
+    "answer": "Friction slows it down",
+    "explanation": "Friction is a force between the ball and the grass that opposes movement, gradually slowing the ball down."
+  },
+  {
+    "id": "s-phys-005",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 3,
+    "prompt": "What happens to a shadow when an object moves closer to a light source?",
+    "type": "mcq",
+    "choices": ["It gets smaller", "It gets bigger", "It disappears", "It stays the same"],
+    "answer": "It gets bigger",
+    "explanation": "When an object is closer to the light source, it blocks more light, making the shadow larger."
+  },
+  {
+    "id": "s-phys-006",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 4,
+    "prompt": "The Earth takes approximately how long to orbit the Sun?",
+    "type": "mcq",
+    "choices": ["24 hours", "7 days", "365¼ days", "28 days"],
+    "answer": "365¼ days",
+    "explanation": "The Earth takes about 365¼ days (one year) to complete one orbit around the Sun. The extra ¼ day is why we have a leap year every 4 years."
+  },
+  {
+    "id": "s-phys-007",
+    "subject": "science",
+    "topic": "physics",
+    "difficulty": 5,
+    "prompt": "In a parallel circuit with two bulbs, what happens if one bulb breaks?",
+    "type": "mcq",
+    "choices": ["Both bulbs go out", "The other bulb stays lit", "The battery dies", "The circuit explodes"],
+    "answer": "The other bulb stays lit",
+    "explanation": "In a parallel circuit, each component has its own path. If one bulb breaks, the other still has a complete circuit and stays lit."
+  }
+]

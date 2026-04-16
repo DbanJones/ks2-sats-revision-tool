@@ -1,0 +1,145 @@
+[
+  {
+    "id": "r-ret-001",
+    "subject": "reading",
+    "topic": "retrieval",
+    "difficulty": 1,
+    "prompt": "Read the passage then answer:\n\n'Tom walked to school every morning. He carried a blue rucksack and wore his favourite red trainers. His best friend, Ella, always met him at the gate.'\n\nWhat colour were Tom's trainers?",
+    "type": "mcq",
+    "choices": ["Blue", "Red", "Green", "Black"],
+    "answer": "Red",
+    "explanation": "The passage says 'his favourite red trainers'. The answer is red."
+  },
+  {
+    "id": "r-ret-002",
+    "subject": "reading",
+    "topic": "retrieval",
+    "difficulty": 1,
+    "prompt": "Read the passage then answer:\n\n'Tom walked to school every morning. He carried a blue rucksack and wore his favourite red trainers. His best friend, Ella, always met him at the gate.'\n\nWho met Tom at the gate?",
+    "type": "mcq",
+    "choices": ["His mum", "Ella", "His teacher", "His dog"],
+    "answer": "Ella",
+    "explanation": "The passage says 'His best friend, Ella, always met him at the gate.'"
+  },
+  {
+    "id": "r-ret-003",
+    "subject": "reading",
+    "topic": "retrieval",
+    "difficulty": 2,
+    "prompt": "Read the passage then answer:\n\n'The ancient castle stood on top of a steep hill. Its grey stone walls had crumbled in places, and ivy crept across the entrance. A wooden drawbridge, now broken, hung over a dry moat.'\n\nWhat material were the castle walls made from?",
+    "type": "mcq",
+    "choices": ["Brick", "Wood", "Grey stone", "Concrete"],
+    "answer": "Grey stone",
+    "explanation": "The passage says 'Its grey stone walls had crumbled in places.'"
+  },
+  {
+    "id": "r-ret-004",
+    "subject": "reading",
+    "topic": "retrieval",
+    "difficulty": 2,
+    "prompt": "Read the passage then answer:\n\n'The ancient castle stood on top of a steep hill. Its grey stone walls had crumbled in places, and ivy crept across the entrance. A wooden drawbridge, now broken, hung over a dry moat.'\n\nWhat was wrong with the drawbridge?",
+    "type": "mcq",
+    "choices": ["It was on fire", "It was broken", "It was locked", "It was missing"],
+    "answer": "It was broken",
+    "explanation": "The passage says 'A wooden drawbridge, now broken, hung over a dry moat.'"
+  },
+  {
+    "id": "r-inf-001",
+    "subject": "reading",
+    "topic": "inference",
+    "difficulty": 2,
+    "prompt": "Read the passage then answer:\n\n'Maya stared at her plate and pushed the vegetables around with her fork. She sighed loudly and looked at the clock.'\n\nHow do you think Maya felt about her dinner?",
+    "type": "mcq",
+    "choices": ["Excited", "She didn't want to eat it", "Hungry", "Happy"],
+    "answer": "She didn't want to eat it",
+    "explanation": "Maya is pushing food around and sighing — these clues tell us she doesn't want to eat her dinner."
+  },
+  {
+    "id": "r-inf-002",
+    "subject": "reading",
+    "topic": "inference",
+    "difficulty": 3,
+    "prompt": "Read the passage then answer:\n\n'Sam pulled his coat tighter and shivered. Leaves swirled around his feet as he hurried along the empty street. The sky was already getting dark at four o'clock.'\n\nWhat season do you think it is?",
+    "type": "mcq",
+    "choices": ["Summer", "Spring", "Autumn or Winter", "We cannot tell"],
+    "answer": "Autumn or Winter",
+    "explanation": "Clues: shivering (cold), falling leaves, dark at 4pm — all point to autumn or winter."
+  },
+  {
+    "id": "r-inf-003",
+    "subject": "reading",
+    "topic": "inference",
+    "difficulty": 3,
+    "prompt": "Read the passage then answer:\n\n'Priya clutched the envelope with trembling hands. She slowly peeled it open, read the first line, and then jumped up, screaming with joy.'\n\nWhat can you infer about the letter's contents?",
+    "type": "mcq",
+    "choices": ["It was bad news", "It was good news", "It was a bill", "It was empty"],
+    "answer": "It was good news",
+    "explanation": "Priya 'jumped up, screaming with joy' — this tells us the letter contained good news."
+  },
+  {
+    "id": "r-inf-004",
+    "subject": "reading",
+    "topic": "inference",
+    "difficulty": 4,
+    "prompt": "Read the passage then answer:\n\n'Mr Harris frowned at the broken window, then looked at the cricket ball on the classroom floor. He folded his arms and turned slowly towards the group of boys who were staring at their shoes.'\n\nWhy were the boys staring at their shoes?",
+    "type": "mcq",
+    "choices": ["They had new shoes", "They felt guilty", "They were tired", "Their shoes were dirty"],
+    "answer": "They felt guilty",
+    "explanation": "The broken window, cricket ball, and the boys not making eye contact all suggest they broke the window and feel guilty."
+  },
+  {
+    "id": "r-vocab-001",
+    "subject": "reading",
+    "topic": "vocabulary",
+    "difficulty": 2,
+    "prompt": "What does the word 'reluctant' mean in: 'She was reluctant to go outside in the rain'?",
+    "type": "mcq",
+    "choices": ["Eager", "Unwilling", "Happy", "Quick"],
+    "answer": "Unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant — she didn't want to go out in the rain."
+  },
+  {
+    "id": "r-vocab-002",
+    "subject": "reading",
+    "topic": "vocabulary",
+    "difficulty": 2,
+    "prompt": "What does 'peered' mean in: 'He peered through the foggy window'?",
+    "type": "mcq",
+    "choices": ["Shouted", "Looked closely", "Ran", "Knocked"],
+    "answer": "Looked closely",
+    "explanation": "'Peered' means looked closely or carefully, usually when it's hard to see."
+  },
+  {
+    "id": "r-vocab-003",
+    "subject": "reading",
+    "topic": "vocabulary",
+    "difficulty": 3,
+    "prompt": "What does 'hastily' mean in: 'She hastily packed her bag and rushed out'?",
+    "type": "mcq",
+    "choices": ["Carefully", "Slowly", "Quickly", "Happily"],
+    "answer": "Quickly",
+    "explanation": "'Hastily' means in a hurry or quickly, often without much care."
+  },
+  {
+    "id": "r-vocab-004",
+    "subject": "reading",
+    "topic": "vocabulary",
+    "difficulty": 4,
+    "prompt": "What does 'ominous' mean in: 'Dark, ominous clouds gathered overhead'?",
+    "type": "mcq",
+    "choices": ["Fluffy and white", "Threatening or menacing", "Colourful", "Tiny"],
+    "answer": "Threatening or menacing",
+    "explanation": "'Ominous' means something that suggests something bad is about to happen — the clouds look threatening."
+  },
+  {
+    "id": "r-vocab-005",
+    "subject": "reading",
+    "topic": "vocabulary",
+    "difficulty": 5,
+    "prompt": "In the sentence 'The ancient ruins were a testament to the civilisation's former grandeur', what does 'grandeur' mean?",
+    "type": "mcq",
+    "choices": ["Sadness", "Impressiveness and magnificence", "Smallness", "Age"],
+    "answer": "Impressiveness and magnificence",
+    "explanation": "'Grandeur' means splendour, magnificence or impressiveness — the civilisation was once great and impressive."
+  }
+]

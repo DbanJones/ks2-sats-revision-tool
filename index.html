@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    KS2 SATs Revision Tool
+    =======================
+    A browser-based quiz app for Year 6 children preparing for
+    Key Stage 2 SATs. No build step, no frameworks, runs offline.
+
+    Files:
+      index.html  — this file (UI structure)
+      styles.css  — all styling, responsive + accessible
+      app.js      — quiz engine, adaptive difficulty, progress
+      data/*.json — question banks per subject
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KS2 SATs revision tool for Year 6 children — daily quizzes in Maths, English, and Science">
+  <meta name="theme-color" content="#4361ee">
+  <title>KS2 SATs Revision</title>
+
+  <!-- Google Font: Nunito (friendly, rounded, great for children) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- App Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       CONFETTI CANVAS — overlays the entire page for celebrations
+       ============================================================ -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================================================
+       MAIN APP CONTAINER
+       ============================================================ -->
+  <div id="app" class="app-container">
+
+    <!-- ── Header ── -->
+    <header class="app-header">
+      <h1>KS2 SATs Revision</h1>
+      <p class="subtitle">Daily quiz — get a little better every day!</p>
+    </header>
+
+    <!-- ── Stats Bar (XP, Streak, Level) ── -->
+    <div id="stats-bar" class="stats-bar hidden">
+      <div class="stat-item">
+        <span id="stat-avatar" class="stat-icon">🎓</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon">⭐</span>
+        <span id="stat-xp">0 XP</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon">🔥</span>
+        <span id="stat-streak">0 days</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon">📊</span>
+        <span id="stat-difficulty">Lvl 2</span>
+      </div>
+    </div>
+
+    <!-- ── XP Progress Bar ── -->
+    <div class="xp-bar-container">
+      <span id="xp-bar-label" class="xp-bar-label">Level 1 — 0/100 XP</span>
+      <div class="xp-bar-track">
+        <div id="xp-bar-fill" class="xp-bar-fill" style="width: 0%;" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCREEN: WELCOME (avatar selection for new users)
+         ============================================================ -->
+    <section id="screen-welcome" class="screen welcome-screen active" aria-label="Welcome">
+      <h2>Choose Your Avatar</h2>
+      <p>Pick a character to get started!</p>
+
+      <!-- Avatar grid — populated by app.js -->
+      <div id="avatar-grid" class="avatar-grid" role="radiogroup" aria-label="Avatar selection"></div>
+
+      <button id="btn-start" class="btn btn-primary btn-block" disabled>
+        Start Quiz!
+      </button>
+    </section>
+
+    <!-- ============================================================
+         SCREEN: QUIZ (daily questions)
+         ============================================================ -->
+    <section id="screen-quiz" class="screen" aria-label="Quiz">
+
+      <!-- Question Card -->
+      <div id="question-card" class="question-card">
+
+        <!-- Question metadata -->
+        <div class="question-number" id="question-number">Question 1 of 10</div>
+        <span class="question-topic topic-maths" id="question-topic">maths — arithmetic</span>
+
+        <!-- Read-aloud button (accessibility) -->
+        <button id="btn-read-aloud" class="read-aloud-btn" aria-label="Read question aloud" title="Read aloud">
+          🔊
+        </button>
+
+        <!-- The question text -->
+        <p class="question-prompt" id="question-prompt"></p>
+
+        <!-- Multiple choice answers -->
+        <div id="choices-container" class="choices-container"></div>
+
+        <!-- Typed answer input (for numeric/text questions) -->
+        <div id="answer-input-group" class="answer-input-group hidden">
+          <input
+            type="text"
+            id="answer-input"
+            class="answer-input"
+            placeholder="Type your answer..."
+            autocomplete="off"
+            aria-label="Your answer"
+          >
+          <button id="btn-submit-answer" class="btn btn-primary">Go</button>
+        </div>
+
+        <!-- Feedback panel (shown after answering) -->
+        <div id="feedback-panel" class="feedback-panel" role="alert">
+          <div class="feedback-title" id="feedback-title"></div>
+          <div class="feedback-text" id="feedback-text"></div>
+        </div>
+
+        <!-- Next question button -->
+        <button id="btn-next" class="btn btn-primary btn-block mt-md hidden">
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SCREEN: PROGRESS (end-of-quiz results)
+         ============================================================ -->
+    <section id="screen-progress" class="screen progress-screen" aria-label="Progress">
+      <h2>Quiz Complete!</h2>
+
+      <!-- Score circle -->
+      <div class="score-circle">
+        <span class="score-number" id="score-number">0/10</span>
+        <span class="score-label" id="score-label">Great effort!</span>
+      </div>
+
+      <!-- Topic breakdown bars -->
+      <div id="topic-breakdown" class="topic-breakdown card mt-lg"></div>
+
+      <!-- Play again button -->
+      <button id="btn-play-again" class="btn btn-primary btn-block mt-lg">
+        Play Again
+      </button>
+    </section>
+
+    <!-- ============================================================
+         SCREEN: BADGES (earned achievements)
+         ============================================================ -->
+    <section id="screen-badges" class="screen" aria-label="Badges">
+      <div class="card">
+        <h2>Your Badges</h2>
+        <p class="mt-sm" style="color: var(--colour-text-light); font-size: 0.85rem;">
+          Score 80%+ on a topic (at least 5 questions) to earn its badge!
+        </p>
+        <div id="badges-grid" class="badges-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SCREEN: SETTINGS (accessibility & preferences)
+         ============================================================ -->
+    <section id="screen-settings" class="screen" aria-label="Settings">
+      <div class="settings-panel">
+        <h3>Settings</h3>
+
+        <!-- Dyslexia-friendly font -->
+        <div class="setting-row">
+          <span class="setting-label">Dyslexia-friendly font</span>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-dyslexia">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <!-- High contrast mode -->
+        <div class="setting-row">
+          <span class="setting-label">High contrast mode</span>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-contrast">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <!-- Read aloud -->
+        <div class="setting-row">
+          <span class="setting-label">Read questions aloud</span>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-read-aloud">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <!-- Reset progress -->
+        <div class="setting-row mt-lg">
+          <span class="setting-label" style="color: var(--colour-danger);">Reset all progress</span>
+          <button id="btn-reset" class="btn btn-secondary" style="border-color: var(--colour-danger); color: var(--colour-danger);">
+            Reset
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NAVIGATION FOOTER
+         ============================================================ -->
+    <nav class="nav-footer" aria-label="Main navigation">
+      <button class="nav-btn" data-screen="quiz" aria-label="Quiz">
+        <span class="nav-icon">📝</span>
+        Quiz
+      </button>
+      <button class="nav-btn" data-screen="badges" aria-label="Badges">
+        <span class="nav-icon">🏆</span>
+        Badges
+      </button>
+      <button class="nav-btn" data-screen="settings" aria-label="Settings">
+        <span class="nav-icon">⚙️</span>
+        Settings
+      </button>
+      <button class="nav-btn" data-screen="parent" aria-label="Parent view">
+        <span class="nav-icon">👨‍👩‍👧</span>
+        Parents
+      </button>
+    </nav>
+
+  </div><!-- /app-container -->
+
+  <!-- ============================================================
+       PARENT OVERLAY (PIN-protected modal)
+       ============================================================ -->
+  <div id="parent-overlay" class="parent-overlay" role="dialog" aria-modal="true" aria-label="Parent dashboard">
+    <div class="parent-modal">
+      <h2>Parent Dashboard</h2>
+      <p style="margin-bottom: 1rem; color: var(--colour-text-light);">Enter the 4-digit PIN to access (default: 1234)</p>
+
+      <!-- PIN entry -->
+      <div class="pin-input" id="pin-input">
+        <input type="password" class="pin-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="PIN digit 1">
+        <input type="password" class="pin-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="PIN digit 2">
+        <input type="password" class="pin-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="PIN digit 3">
+        <input type="password" class="pin-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="PIN digit 4">
+      </div>
+
+      <!-- Parent content (hidden until PIN entered) -->
+      <div id="parent-content" class="hidden">
+        <h3>Topic Performance</h3>
+        <div id="parent-heatmap" class="heatmap mb-lg"></div>
+
+        <div id="parent-suggestions" class="mb-lg"></div>
+
+        <div id="parent-weekly" class="mb-lg"></div>
+
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button id="btn-parent-print" class="btn btn-secondary">
+            🖨️ Print Report
+          </button>
+          <button id="btn-parent-close" class="btn btn-primary">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Close button (visible before PIN entry too) -->
+      <button class="btn btn-secondary mt-md btn-block btn-parent-close-alt" style="margin-top: 1rem;" onclick="document.getElementById('parent-overlay').classList.remove('visible'); document.querySelectorAll('.pin-digit').forEach(i=>i.value=''); document.getElementById('parent-content').classList.add('hidden');">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       APP SCRIPT — loaded last for fastest paint
+       ============================================================ -->
+  <script src="app.js"></script>
+
+</body>
+</html>
