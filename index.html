@@ -15,9 +15,9 @@
   -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="KS2 SATs revision tool for Year 6 children — daily quizzes in Maths, English, and Science">
-  <meta name="theme-color" content="#4361ee">
-  <title>KS2 SATs Revision</title>
+  <meta name="description" content="Nate's KS2 SATs revision tool — daily quizzes in Maths, English, and Science">
+  <meta name="theme-color" content="#2563eb">
+  <title>Nate's SATs Revision</title>
 
   <!-- Google Font: Nunito (friendly, rounded, great for children) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,8 +41,8 @@
 
     <!-- ── Header ── -->
     <header class="app-header">
-      <h1>KS2 SATs Revision</h1>
-      <p class="subtitle">Daily quiz — get a little better every day!</p>
+      <h1>Nate's SATs Revision 🐵</h1>
+      <p class="subtitle">Daily quiz — smash it like a guitar solo! 🎸</p>
     </header>
 
     <!-- ── Stats Bar (XP, Streak, Level) ── -->
@@ -76,14 +76,14 @@
          SCREEN: WELCOME (avatar selection for new users)
          ============================================================ -->
     <section id="screen-welcome" class="screen welcome-screen active" aria-label="Welcome">
-      <h2>Choose Your Avatar</h2>
-      <p>Pick a character to get started!</p>
+      <h2>Hey Nate! Choose Your Avatar</h2>
+      <p>Pick your character and let's go! 🐒</p>
 
       <!-- Avatar grid — populated by app.js -->
       <div id="avatar-grid" class="avatar-grid" role="radiogroup" aria-label="Avatar selection"></div>
 
       <button id="btn-start" class="btn btn-primary btn-block" disabled>
-        Start Quiz!
+        Let's Go Nate!
       </button>
     </section>
 
@@ -140,7 +140,7 @@
          SCREEN: PROGRESS (end-of-quiz results)
          ============================================================ -->
     <section id="screen-progress" class="screen progress-screen" aria-label="Progress">
-      <h2>Quiz Complete!</h2>
+      <h2>Quiz Complete! 💥</h2>
 
       <!-- Score circle -->
       <div class="score-circle">
@@ -153,7 +153,7 @@
 
       <!-- Play again button -->
       <button id="btn-play-again" class="btn btn-primary btn-block mt-lg">
-        Play Again
+        Go Again! 🛴
       </button>
     </section>
 
@@ -244,7 +244,7 @@
   <div id="parent-overlay" class="parent-overlay" role="dialog" aria-modal="true" aria-label="Parent dashboard">
     <div class="parent-modal">
       <h2>Parent Dashboard</h2>
-      <p style="margin-bottom: 1rem; color: var(--colour-text-light);">Enter the 4-digit PIN to access (default: 1234)</p>
+      <p style="margin-bottom: 1rem; color: var(--colour-text-light);">Enter the 4-digit PIN to see Nate's progress (default: 1234)</p>
 
       <!-- PIN entry -->
       <div class="pin-input" id="pin-input">

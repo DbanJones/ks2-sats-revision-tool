@@ -29,32 +29,32 @@ const STREAK_GRACE_HOURS = 48;       // hours before streak resets (grace day)
 const PARENT_PIN = '1234';           // default parent PIN
 const SUBJECTS = ['maths', 'gps', 'reading', 'science'];
 
-// Avatars: first 4 are free, rest unlock at XP milestones
+// Avatars: monkey-themed for Nate! First 4 free, rest unlock at XP milestones
 const AVATARS = [
-  { emoji: '🦊', name: 'Fox', xpRequired: 0 },
-  { emoji: '🐱', name: 'Cat', xpRequired: 0 },
-  { emoji: '🐶', name: 'Dog', xpRequired: 0 },
-  { emoji: '🐰', name: 'Bunny', xpRequired: 0 },
-  { emoji: '🦄', name: 'Unicorn', xpRequired: 200 },
-  { emoji: '🐉', name: 'Dragon', xpRequired: 500 },
-  { emoji: '🦅', name: 'Eagle', xpRequired: 1000 },
-  { emoji: '🐙', name: 'Octopus', xpRequired: 2000 },
+  { emoji: '🐵', name: 'Monkey', xpRequired: 0 },
+  { emoji: '🐒', name: 'Cheeky Monkey', xpRequired: 0 },
+  { emoji: '🦍', name: 'Gorilla', xpRequired: 0 },
+  { emoji: '🎸', name: 'Guitar Hero', xpRequired: 0 },
+  { emoji: '🛴', name: 'Scooter King', xpRequired: 200 },
+  { emoji: '💥', name: 'Explosion', xpRequired: 500 },
+  { emoji: '🙈', name: 'See-No-Evil', xpRequired: 1000 },
+  { emoji: '🙉', name: 'Hear-No-Evil', xpRequired: 2000 },
 ];
 
-// Badge definitions: earned by mastering topics
+// Badge definitions: Nate-themed names, earned by mastering topics
 const BADGES = [
   { id: 'arithmetic', name: 'Number Ninja', icon: '🔢', topic: 'arithmetic', threshold: 0.8 },
-  { id: 'times-tables', name: 'Times Table Star', icon: '⭐', topic: 'times-tables', threshold: 0.8 },
-  { id: 'fractions', name: 'Fraction Master', icon: '🍕', topic: 'fractions', threshold: 0.8 },
-  { id: 'reasoning', name: 'Reasoning Ace', icon: '🧠', topic: 'reasoning', threshold: 0.8 },
-  { id: 'grammar', name: 'Grammar Guru', icon: '📝', topic: 'grammar', threshold: 0.8 },
+  { id: 'times-tables', name: 'Times Table Shredder', icon: '🎸', topic: 'times-tables', threshold: 0.8 },
+  { id: 'fractions', name: 'Fraction Monkey', icon: '🐵', topic: 'fractions', threshold: 0.8 },
+  { id: 'reasoning', name: 'Big Brain Nate', icon: '🧠', topic: 'reasoning', threshold: 0.8 },
+  { id: 'grammar', name: 'Grammar Gorilla', icon: '🦍', topic: 'grammar', threshold: 0.8 },
   { id: 'punctuation', name: 'Punctuation Pro', icon: '✏️', topic: 'punctuation', threshold: 0.8 },
-  { id: 'spelling', name: 'Spelling Bee', icon: '🐝', topic: 'spelling', threshold: 0.8 },
+  { id: 'spelling', name: 'Spelling Shredder', icon: '🎸', topic: 'spelling', threshold: 0.8 },
   { id: 'retrieval', name: 'Detail Detective', icon: '🔍', topic: 'retrieval', threshold: 0.8 },
-  { id: 'inference', name: 'Reading Between Lines', icon: '📖', topic: 'inference', threshold: 0.8 },
+  { id: 'inference', name: 'Mind Reader', icon: '🙈', topic: 'inference', threshold: 0.8 },
   { id: 'vocabulary', name: 'Word Wizard', icon: '🧙', topic: 'vocabulary', threshold: 0.8 },
-  { id: 'biology', name: 'Life Scientist', icon: '🌱', topic: 'biology', threshold: 0.8 },
-  { id: 'chemistry', name: 'Chemistry Champ', icon: '⚗️', topic: 'chemistry', threshold: 0.8 },
+  { id: 'biology', name: 'Monkey Scientist', icon: '🐒', topic: 'biology', threshold: 0.8 },
+  { id: 'chemistry', name: 'Explosion Expert', icon: '💥', topic: 'chemistry', threshold: 0.8 },
   { id: 'physics', name: 'Physics Whiz', icon: '⚡', topic: 'physics', threshold: 0.8 },
 ];
 
@@ -366,7 +366,7 @@ const Confetti = {
   burst(count = 40) {
     if (!this.ctx) return;
 
-    const colours = ['#f72585', '#4361ee', '#06d6a0', '#ffd166', '#f9c74f', '#ef476f'];
+    const colours = ['#2563eb', '#3b82f6', '#60a5fa', '#f97316', '#fb923c', '#fbbf24'];
     const cx = this.canvas.width / 2;
 
     for (let i = 0; i < count; i++) {
@@ -991,11 +991,11 @@ const UI = {
    */
   _getScoreMessage(score, total) {
     const pct = score / total;
-    if (pct === 1) return 'Perfect score! Amazing!';
-    if (pct >= 0.8) return 'Brilliant work!';
-    if (pct >= 0.6) return 'Good effort! Keep going!';
-    if (pct >= 0.4) return 'Nice try! Practice makes perfect!';
-    return 'Keep trying! You will get better!';
+    if (pct === 1) return 'BOOM! Perfect score Nate! 💥🐵';
+    if (pct >= 0.8) return 'Smashed it like a guitar solo! 🎸';
+    if (pct >= 0.6) return 'Nice one Nate! Keep scooting! 🛴';
+    if (pct >= 0.4) return 'Good try Nate! Monkeys never give up! 🐒';
+    return 'Keep going Nate! Even Niah would be impressed! 💪';
   },
 
   /** Render topic breakdown bars on the progress screen */

@@ -11,17 +11,17 @@
 
 /* ---------- CSS Custom Properties (Theme) ---------- */
 :root {
-  /* Primary palette — friendly and encouraging */
-  --colour-primary: #4361ee;
-  --colour-primary-dark: #3a56d4;
-  --colour-secondary: #f72585;
+  /* Primary palette — Nate's blue theme with explosion-orange accents */
+  --colour-primary: #2563eb;
+  --colour-primary-dark: #1d4ed8;
+  --colour-secondary: #f97316;
   --colour-success: #06d6a0;
-  --colour-warning: #ffd166;
-  --colour-danger: #ef476f;
-  --colour-xp: #f9c74f;
+  --colour-warning: #fbbf24;
+  --colour-danger: #ef4444;
+  --colour-xp: #f97316;
 
   /* Neutrals */
-  --colour-bg: #f8f9fa;
+  --colour-bg: #eff6ff;
   --colour-surface: #ffffff;
   --colour-text: #212529;
   --colour-text-light: #6c757d;
@@ -178,7 +178,7 @@ body {
 
 .xp-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--colour-xp), #f9844a);
+  background: linear-gradient(90deg, #3b82f6, var(--colour-xp));
   border-radius: 6px;
   transition: width 0.5s ease;
   min-width: 0;
@@ -233,7 +233,7 @@ body {
 
 .avatar-btn.selected {
   border-color: var(--colour-primary);
-  background: #eef0ff;
+  background: #dbeafe;
   transform: scale(1.1);
 }
 
@@ -328,7 +328,7 @@ body {
 
 .choice-btn:hover:not(:disabled) {
   border-color: var(--colour-primary);
-  background: #eef0ff;
+  background: #dbeafe;
 }
 
 .choice-btn:disabled {
@@ -476,7 +476,7 @@ body {
   width: 140px;
   height: 140px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--colour-primary), var(--colour-secondary));
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
   display: flex;
   flex-direction: column;
   align-items: center;

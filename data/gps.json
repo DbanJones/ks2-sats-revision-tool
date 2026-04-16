@@ -4,44 +4,44 @@
     "subject": "gps",
     "topic": "grammar",
     "difficulty": 1,
-    "prompt": "Which word is a noun in this sentence? 'The cat sat on the mat.'",
+    "prompt": "Which word is a noun in this sentence? 'The monkey sat on the branch.'",
     "type": "mcq",
-    "choices": ["sat", "on", "cat", "the"],
-    "answer": "cat",
-    "explanation": "'Cat' is a noun — it names a thing (an animal). 'Mat' is also a noun."
+    "choices": ["sat", "on", "monkey", "the"],
+    "answer": "monkey",
+    "explanation": "'Monkey' is a noun — it names a thing (an animal). 'Branch' is also a noun."
   },
   {
     "id": "g-gram-002",
     "subject": "gps",
     "topic": "grammar",
     "difficulty": 1,
-    "prompt": "Which word is a verb? 'She quickly ran to the shop.'",
+    "prompt": "Which word is a verb? 'Nate quickly scooted to the skatepark.'",
     "type": "mcq",
-    "choices": ["she", "quickly", "ran", "shop"],
-    "answer": "ran",
-    "explanation": "'Ran' is the verb — it tells you what she did (an action word)."
+    "choices": ["Nate", "quickly", "scooted", "skatepark"],
+    "answer": "scooted",
+    "explanation": "'Scooted' is the verb — it tells you what Nate did (an action word)."
   },
   {
     "id": "g-gram-003",
     "subject": "gps",
     "topic": "grammar",
     "difficulty": 2,
-    "prompt": "Which word is an adverb? 'The dog barked loudly at the postman.'",
+    "prompt": "Which word is an adverb? 'Nate strummed the guitar loudly in his room.'",
     "type": "mcq",
-    "choices": ["dog", "barked", "loudly", "postman"],
+    "choices": ["Nate", "strummed", "loudly", "room"],
     "answer": "loudly",
-    "explanation": "'Loudly' is an adverb — it describes how the dog barked."
+    "explanation": "'Loudly' is an adverb — it describes how Nate strummed the guitar."
   },
   {
     "id": "g-gram-004",
     "subject": "gps",
     "topic": "grammar",
     "difficulty": 2,
-    "prompt": "What type of word is 'beautiful' in: 'The beautiful garden was full of flowers'?",
+    "prompt": "What type of word is 'spectacular' in: 'Nate did a spectacular trick on his scooter'?",
     "type": "mcq",
     "choices": ["Noun", "Verb", "Adjective", "Adverb"],
     "answer": "Adjective",
-    "explanation": "'Beautiful' is an adjective — it describes the noun 'garden'."
+    "explanation": "'Spectacular' is an adjective — it describes the noun 'trick'."
   },
   {
     "id": "g-gram-005",
@@ -50,8 +50,8 @@
     "difficulty": 3,
     "prompt": "Which sentence uses the correct form of the verb?",
     "type": "mcq",
-    "choices": ["They was playing outside.", "They were playing outside.", "They is playing outside.", "They am playing outside."],
-    "answer": "They were playing outside.",
+    "choices": ["They was playing guitar.", "They were playing guitar.", "They is playing guitar.", "They am playing guitar."],
+    "answer": "They were playing guitar.",
     "explanation": "'They' is plural, so it needs 'were' (not 'was', 'is', or 'am')."
   },
   {
@@ -59,9 +59,9 @@
     "subject": "gps",
     "topic": "grammar",
     "difficulty": 3,
-    "prompt": "What is the subordinate clause in: 'Although it was raining, we went to the park'?",
+    "prompt": "What is the subordinate clause in: 'Although it was raining, Nate scooted to the beach'?",
     "type": "mcq",
-    "choices": ["we went to the park", "Although it was raining", "to the park", "it was raining"],
+    "choices": ["Nate scooted to the beach", "Although it was raining", "to the beach", "it was raining"],
     "answer": "Although it was raining",
     "explanation": "'Although it was raining' is the subordinate clause — it starts with the conjunction 'although' and cannot stand alone as a sentence."
   },
@@ -72,9 +72,9 @@
     "difficulty": 4,
     "prompt": "Which sentence is written in the passive voice?",
     "type": "mcq",
-    "choices": ["The chef cooked the meal.", "The meal was cooked by the chef.", "The chef is cooking.", "They cooked a meal."],
-    "answer": "The meal was cooked by the chef.",
-    "explanation": "In the passive voice, the subject receives the action. 'The meal was cooked by the chef' — the meal (subject) receives the cooking."
+    "choices": ["Nate played the guitar.", "The guitar was played by Nate.", "Nate is playing.", "They played a song."],
+    "answer": "The guitar was played by Nate.",
+    "explanation": "In the passive voice, the subject receives the action. 'The guitar was played by Nate' — the guitar (subject) receives the playing."
   },
   {
     "id": "g-gram-008",
@@ -95,13 +95,13 @@
     "prompt": "Which sentence uses a relative clause correctly?",
     "type": "mcq",
     "choices": [
-      "The boy who won the race celebrated.",
-      "The boy won who the race celebrated.",
-      "Who the boy won the race celebrated.",
-      "The boy the race who won celebrated."
+      "The monkey who stole the banana escaped.",
+      "The monkey stole who the banana escaped.",
+      "Who the monkey stole the banana escaped.",
+      "The monkey the banana who stole escaped."
     ],
-    "answer": "The boy who won the race celebrated.",
-    "explanation": "A relative clause starts with who/which/that and gives extra info about a noun. 'Who won the race' tells us more about 'the boy'."
+    "answer": "The monkey who stole the banana escaped.",
+    "explanation": "A relative clause starts with who/which/that and gives extra info about a noun. 'Who stole the banana' tells us more about 'the monkey'."
   },
   {
     "id": "g-punct-001",
@@ -110,8 +110,8 @@
     "difficulty": 1,
     "prompt": "Which sentence uses a capital letter correctly?",
     "type": "mcq",
-    "choices": ["i went to school.", "I went to school.", "i Went to School.", "i went to School."],
-    "answer": "I went to school.",
+    "choices": ["i went to the beach.", "I went to the beach.", "i Went to the Beach.", "i went to the Beach."],
+    "answer": "I went to the beach.",
     "explanation": "'I' is always a capital letter, and the first word of a sentence needs a capital too."
   },
   {
@@ -119,22 +119,22 @@
     "subject": "gps",
     "topic": "punctuation",
     "difficulty": 1,
-    "prompt": "What punctuation mark goes at the end of: 'What time is it'",
+    "prompt": "What punctuation mark goes at the end of: 'Where is Nate's scooter'",
     "type": "mcq",
     "choices": ["Full stop (.)", "Question mark (?)", "Exclamation mark (!)", "Comma (,)"],
     "answer": "Question mark (?)",
-    "explanation": "It is asking a question, so it needs a question mark: 'What time is it?'"
+    "explanation": "It is asking a question, so it needs a question mark: 'Where is Nate's scooter?'"
   },
   {
     "id": "g-punct-003",
     "subject": "gps",
     "topic": "punctuation",
     "difficulty": 2,
-    "prompt": "Where should the apostrophe go? 'The dogs bone was buried.'",
+    "prompt": "Where should the apostrophe go? 'The monkeys banana was stolen.'",
     "type": "mcq",
-    "choices": ["dog's", "dogs'", "dogs's", "No apostrophe needed"],
-    "answer": "dog's",
-    "explanation": "One dog owns the bone, so the apostrophe goes before the s: the dog's bone."
+    "choices": ["monkey's", "monkeys'", "monkeys's", "No apostrophe needed"],
+    "answer": "monkey's",
+    "explanation": "One monkey owns the banana, so the apostrophe goes before the s: the monkey's banana."
   },
   {
     "id": "g-punct-004",
@@ -144,13 +144,13 @@
     "prompt": "Which sentence uses commas correctly in a list?",
     "type": "mcq",
     "choices": [
-      "I bought apples oranges and bananas.",
-      "I bought apples, oranges, and bananas.",
-      "I bought, apples oranges and, bananas.",
-      "I, bought apples oranges and bananas."
+      "Nate packed his guitar scooter and helmet.",
+      "Nate packed his guitar, scooter, and helmet.",
+      "Nate packed, his guitar scooter and, helmet.",
+      "Nate, packed his guitar scooter and helmet."
     ],
-    "answer": "I bought apples, oranges, and bananas.",
-    "explanation": "In a list, put commas between each item: apples, oranges, and bananas."
+    "answer": "Nate packed his guitar, scooter, and helmet.",
+    "explanation": "In a list, put commas between each item: guitar, scooter, and helmet."
   },
   {
     "id": "g-punct-005",
@@ -159,9 +159,9 @@
     "difficulty": 3,
     "prompt": "Which sentence correctly uses an apostrophe for contraction?",
     "type": "mcq",
-    "choices": ["I do'nt like peas.", "I dont' like peas.", "I don't like peas.", "I dont like pea's."],
-    "answer": "I don't like peas.",
-    "explanation": "'Don't' is short for 'do not'. The apostrophe replaces the missing letter 'o'."
+    "choices": ["Nate do'snt like rain.", "Nate dosnt' like rain.", "Nate doesn't like rain.", "Nate doesnt like rain'."],
+    "answer": "Nate doesn't like rain.",
+    "explanation": "'Doesn't' is short for 'does not'. The apostrophe replaces the missing letter 'o'."
   },
   {
     "id": "g-punct-006",
@@ -171,13 +171,13 @@
     "prompt": "Which sentence uses a semicolon correctly?",
     "type": "mcq",
     "choices": [
-      "I like cats; they are soft and cuddly.",
-      "I like; cats they are soft and cuddly.",
-      "I like cats they; are soft and cuddly.",
-      "I; like cats they are soft and cuddly."
+      "Nate loves monkeys; they are funny and clever.",
+      "Nate loves; monkeys they are funny and clever.",
+      "Nate loves monkeys they; are funny and clever.",
+      "Nate; loves monkeys they are funny and clever."
     ],
-    "answer": "I like cats; they are soft and cuddly.",
-    "explanation": "A semicolon joins two closely related main clauses. Both 'I like cats' and 'they are soft and cuddly' are complete sentences."
+    "answer": "Nate loves monkeys; they are funny and clever.",
+    "explanation": "A semicolon joins two closely related main clauses. Both 'Nate loves monkeys' and 'they are funny and clever' are complete sentences."
   },
   {
     "id": "g-spell-001",
@@ -250,7 +250,7 @@
     "subject": "gps",
     "topic": "spelling",
     "difficulty": 5,
-    "prompt": "Which word completes the sentence correctly? 'The weather had a big _____ on the match.'",
+    "prompt": "Which word completes the sentence correctly? 'The explosion had a big _____ on the building.'",
     "type": "mcq",
     "choices": ["affect", "effect", "afect", "efect"],
     "answer": "effect",

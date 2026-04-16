@@ -24,10 +24,10 @@
     "subject": "maths",
     "topic": "arithmetic",
     "difficulty": 1,
-    "prompt": "What is 24 × 5?",
+    "prompt": "Nate practises guitar for 24 minutes a day. How many minutes does he practise in 5 days?",
     "type": "numeric",
     "answer": 120,
-    "explanation": "24 × 5 = 20 × 5 + 4 × 5 = 100 + 20 = 120."
+    "explanation": "24 × 5 = 20 × 5 + 4 × 5 = 100 + 20 = 120 minutes."
   },
   {
     "id": "m-arith-004",
@@ -44,30 +44,30 @@
     "subject": "maths",
     "topic": "arithmetic",
     "difficulty": 2,
-    "prompt": "What is 36 × 14?",
+    "prompt": "Nate scoots 36 metres every minute. How far does he go in 14 minutes?",
     "type": "numeric",
     "answer": 504,
-    "explanation": "36 × 14 = 36 × 10 + 36 × 4 = 360 + 144 = 504."
+    "explanation": "36 × 14 = 36 × 10 + 36 × 4 = 360 + 144 = 504 metres."
   },
   {
     "id": "m-arith-006",
     "subject": "maths",
     "topic": "arithmetic",
     "difficulty": 2,
-    "prompt": "What is 846 ÷ 2?",
+    "prompt": "Nate and Niah share 846 sweets equally. How many does each get?",
     "type": "numeric",
     "answer": 423,
-    "explanation": "846 ÷ 2: 8÷2=4, 4÷2=2, 6÷2=3. Answer: 423."
+    "explanation": "846 ÷ 2: 8÷2=4, 4÷2=2, 6÷2=3. Answer: 423 each."
   },
   {
     "id": "m-arith-007",
     "subject": "maths",
     "topic": "arithmetic",
     "difficulty": 3,
-    "prompt": "What is 4,562 × 7?",
+    "prompt": "A troop of monkeys eats 4,562 bananas a week. How many do they eat in 7 weeks?",
     "type": "numeric",
     "answer": 31934,
-    "explanation": "4,562 × 7: 2×7=14, 6×7+1=43, 5×7+4=39, 4×7+3=31. Answer: 31,934."
+    "explanation": "4,562 × 7: 2×7=14, 6×7+1=43, 5×7+4=39, 4×7+3=31. Answer: 31,934 bananas."
   },
   {
     "id": "m-arith-008",
@@ -84,7 +84,7 @@
     "subject": "maths",
     "topic": "arithmetic",
     "difficulty": 4,
-    "prompt": "What is 2,456 × 23?",
+    "prompt": "A guitar shop sells 2,456 picks a month. How many is that in 23 months?",
     "type": "numeric",
     "answer": 56488,
     "explanation": "2,456 × 23 = 2,456 × 20 + 2,456 × 3 = 49,120 + 7,368 = 56,488."
@@ -104,7 +104,7 @@
     "subject": "maths",
     "topic": "times-tables",
     "difficulty": 1,
-    "prompt": "What is 6 × 7?",
+    "prompt": "Nate has 6 rows of guitar picks with 7 in each row. How many picks in total?",
     "type": "numeric",
     "answer": 42,
     "explanation": "6 × 7 = 42. A handy trick: 6 × 7 is 'six sevens are forty-two'."
@@ -124,7 +124,7 @@
     "subject": "maths",
     "topic": "times-tables",
     "difficulty": 1,
-    "prompt": "What is 7 × 8?",
+    "prompt": "There are 7 monkeys and each one has 8 bananas. How many bananas altogether?",
     "type": "numeric",
     "answer": 56,
     "explanation": "7 × 8 = 56. Think: 5, 6, 7, 8 → 56 = 7 × 8."
@@ -134,7 +134,7 @@
     "subject": "maths",
     "topic": "times-tables",
     "difficulty": 2,
-    "prompt": "What is 12 × 11?",
+    "prompt": "Nate does 12 scooter tricks. Niah says she can do 11 times as many. How many is that?",
     "type": "numeric",
     "answer": 132,
     "explanation": "12 × 11 = 12 × 10 + 12 × 1 = 120 + 12 = 132."
@@ -154,7 +154,7 @@
     "subject": "maths",
     "topic": "times-tables",
     "difficulty": 3,
-    "prompt": "What is 63 ÷ 9?",
+    "prompt": "Nate shares 63 monkey stickers equally among 9 friends. How many does each friend get?",
     "type": "numeric",
     "answer": 7,
     "explanation": "63 ÷ 9 = 7 because 9 × 7 = 63."
@@ -164,7 +164,7 @@
     "subject": "maths",
     "topic": "fractions",
     "difficulty": 1,
-    "prompt": "What is ½ of 48?",
+    "prompt": "Nate has 48 guitar strings. He uses ½ of them. How many did he use?",
     "type": "numeric",
     "answer": 24,
     "explanation": "½ of 48 = 48 ÷ 2 = 24."
@@ -174,10 +174,10 @@
     "subject": "maths",
     "topic": "fractions",
     "difficulty": 2,
-    "prompt": "What is ¾ of 120?",
+    "prompt": "A beach on the south coast is 120 metres long. Nate scoots ¾ of it. How far is that?",
     "type": "numeric",
     "answer": 90,
-    "explanation": "¼ of 120 = 30, so ¾ = 30 × 3 = 90."
+    "explanation": "¼ of 120 = 30, so ¾ = 30 × 3 = 90 metres."
   },
   {
     "id": "m-frac-003",
@@ -195,10 +195,10 @@
     "subject": "maths",
     "topic": "fractions",
     "difficulty": 3,
-    "prompt": "What is ⅓ of 270?",
+    "prompt": "A zoo has 270 monkeys. ⅓ of them are baby monkeys. How many babies are there?",
     "type": "numeric",
     "answer": 90,
-    "explanation": "⅓ of 270 = 270 ÷ 3 = 90."
+    "explanation": "⅓ of 270 = 270 ÷ 3 = 90 baby monkeys."
   },
   {
     "id": "m-frac-005",
@@ -216,11 +216,11 @@
     "subject": "maths",
     "topic": "fractions",
     "difficulty": 4,
-    "prompt": "What is 2/5 + 3/10?",
+    "prompt": "Nate eats 2/5 of a pizza. Niah eats 3/10. How much did they eat together?",
     "type": "mcq",
     "choices": ["7/10", "5/15", "½", "5/10"],
     "answer": "7/10",
-    "explanation": "2/5 = 4/10, so 4/10 + 3/10 = 7/10."
+    "explanation": "2/5 = 4/10, so 4/10 + 3/10 = 7/10 of the pizza."
   },
   {
     "id": "m-frac-007",
@@ -238,7 +238,7 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 1,
-    "prompt": "A book costs £3.50. How much change do you get from £5?",
+    "prompt": "A set of guitar strings costs £3.50. How much change does Nate get from £5?",
     "type": "mcq",
     "choices": ["£1.50", "£2.50", "£1.00", "£2.00"],
     "answer": "£1.50",
@@ -249,17 +249,17 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 2,
-    "prompt": "There are 24 children in a class. ¼ of them walk to school. How many walk?",
+    "prompt": "There are 24 children in Nate's class. ¼ of them scoot to school. How many scoot?",
     "type": "numeric",
     "answer": 6,
-    "explanation": "¼ of 24 = 24 ÷ 4 = 6 children walk."
+    "explanation": "¼ of 24 = 24 ÷ 4 = 6 children scoot."
   },
   {
     "id": "m-reason-003",
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 2,
-    "prompt": "A rectangle is 8 cm long and 5 cm wide. What is its perimeter?",
+    "prompt": "Nate's scooter ramp is 8 cm long and 5 cm wide. What is its perimeter?",
     "type": "numeric",
     "answer": 26,
     "explanation": "Perimeter = 2 × (8 + 5) = 2 × 13 = 26 cm."
@@ -269,7 +269,7 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 3,
-    "prompt": "A train leaves at 09:45 and arrives at 11:20. How many minutes is the journey?",
+    "prompt": "Nate's train to Brighton leaves at 09:45 and arrives at 11:20. How many minutes is the journey?",
     "type": "numeric",
     "answer": 95,
     "explanation": "09:45 to 10:00 = 15 min, 10:00 to 11:00 = 60 min, 11:00 to 11:20 = 20 min. Total = 95 minutes."
@@ -279,7 +279,7 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 3,
-    "prompt": "What is the area of a triangle with base 10 cm and height 6 cm?",
+    "prompt": "A ramp for Nate's scooter is a triangle with base 10 cm and height 6 cm. What is its area?",
     "type": "numeric",
     "answer": 30,
     "explanation": "Area of triangle = ½ × base × height = ½ × 10 × 6 = 30 cm²."
@@ -289,18 +289,18 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 4,
-    "prompt": "A bag has 3 red, 5 blue, and 2 green marbles. What is the probability of picking a blue marble?",
+    "prompt": "Nate has 3 red, 5 blue, and 2 green guitar picks in a bag. What is the probability of picking a blue one?",
     "type": "mcq",
     "choices": ["1/2", "1/3", "5/10", "Both 1/2 and 5/10"],
     "answer": "Both 1/2 and 5/10",
-    "explanation": "Total marbles = 10. Blue = 5. Probability = 5/10 = 1/2. Both answers are correct!"
+    "explanation": "Total picks = 10. Blue = 5. Probability = 5/10 = 1/2. Both answers are correct!"
   },
   {
     "id": "m-reason-007",
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 4,
-    "prompt": "Apples cost 35p each. How much do 15 apples cost? Give your answer in pounds.",
+    "prompt": "Bananas at the south coast market cost 35p each. Nate buys 15 for the monkeys. How much in pounds?",
     "type": "numeric",
     "answer": 5.25,
     "explanation": "15 × 35p = 525p = £5.25."
@@ -310,7 +310,7 @@
     "subject": "maths",
     "topic": "reasoning",
     "difficulty": 5,
-    "prompt": "A cuboid is 4 cm × 3 cm × 5 cm. What is its volume in cm³?",
+    "prompt": "Nate builds a speaker box that is 4 cm × 3 cm × 5 cm. What is its volume in cm³?",
     "type": "numeric",
     "answer": 60,
     "explanation": "Volume = length × width × height = 4 × 3 × 5 = 60 cm³."
